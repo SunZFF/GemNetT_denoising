@@ -1,0 +1,7 @@
+- adapter.pretrained_name=mattergen_base
+- data_module.root_dir=E:\Code\material_generation\project\dataset\mp_3D_cifs
+- trainer.max_epochs=200
+- lightning_module.optimizer_partial.lr=5e-06
+- trainer.accelerator=cuda
+- trainer.devices=1
+- trainer.logger=null
